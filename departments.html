@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore all 7 engineering departments at PVCE – CSE, IT, AI&DS, ECE, EEE, Mechanical, and Civil Engineering programs with detailed overviews.">
+  <title>Departments | Prince Dr. K. Vasudevan College of Engineering</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+<div id="nav-placeholder"></div>
+
+<!-- Page Hero -->
+<section class="page-hero" aria-label="Departments page hero">
+  <div class="container page-hero-content">
+    <span class="section-tag">Academic Excellence</span>
+    <h1>Our <span style="color:var(--accent)">Departments</span></h1>
+    <p>Seven cutting-edge engineering departments offering B.E./B.Tech programs aligned with industry needs.</p>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span>›</span>
+      <span>Departments</span>
+    </nav>
+  </div>
+</section>
+
+<section class="section" id="departments-section" aria-labelledby="dept-title">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Programs</span>
+      <h2 class="section-title" id="dept-title">Engineering <span>Programs</span></h2>
+      <div class="section-divider"></div>
+      <p class="section-desc">Select a department to explore its curriculum, career paths, and specializations.</p>
+    </div>
+
+    <!-- Department Tabs -->
+    <div class="dept-tabs" role="tablist" aria-label="Departments">
+      <button class="dept-tab active" data-dept="cse" role="tab" aria-selected="true" aria-controls="dept-cse" id="tab-cse">💻 CSE</button>
+      <button class="dept-tab" data-dept="it" role="tab" aria-selected="false" aria-controls="dept-it" id="tab-it">🌐 IT</button>
+      <button class="dept-tab" data-dept="aids" role="tab" aria-selected="false" aria-controls="dept-aids" id="tab-aids">🤖 AI & DS</button>
+      <button class="dept-tab" data-dept="ece" role="tab" aria-selected="false" aria-controls="dept-ece" id="tab-ece">📡 ECE</button>
+      <button class="dept-tab" data-dept="eee" role="tab" aria-selected="false" aria-controls="dept-eee" id="tab-eee">⚡ EEE</button>
+      <button class="dept-tab" data-dept="mech" role="tab" aria-selected="false" aria-controls="dept-mech" id="tab-mech">⚙️ Mechanical</button>
+      <button class="dept-tab" data-dept="civil" role="tab" aria-selected="false" aria-controls="dept-civil" id="tab-civil">🏗️ Civil</button>
+    </div>
+
+    <!-- CSE Panel -->
+    <div class="dept-panel active" id="dept-cse" role="tabpanel" aria-labelledby="tab-cse">
+      <div class="dept-content">
+        <div class="dept-overview">
+          <h2>Computer Science Engineering</h2>
+          <p>The Department of Computer Science Engineering is the flagship program at PVCE, offering a comprehensive curriculum that covers software engineering, algorithms, AI/ML, cloud computing, cybersecurity, and full-stack development. Students graduate with deep theoretical knowledge and hands-on practical skills.</p>
+          <p>With dedicated labs for machine learning, data structures, networking, and operating systems, the department ensures students are industry-ready from day one.</p>
+          <div class="dept-highlights">
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>450 seats across 3 sections</div>
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>Industry-integrated curriculum</div>
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>99% placement rate (2024-25)</div>
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>Google & Microsoft tech partnerships</div>
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>Active ACM & IEEE student chapters</div>
+          </div>
+        </div>
+        <div class="dept-illustration">
+          <svg viewBox="0 0 300 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs><linearGradient id="cseG" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="rgba(246,185,59,0.3)"/><stop offset="100%" stop-color="rgba(255,255,255,0.05)"/></linearGradient></defs>
+            <!-- Monitor -->
+            <rect x="60" y="40" width="180" height="130" rx="10" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+            <rect x="68" y="48" width="164" height="114" rx="6" fill="rgba(10,30,50,0.6)"/>
+            <!-- Code on screen -->
+            <text x="78" y="75" font-family="monospace" font-size="10" fill="#F6B93B">function solve() {</text>
+            <text x="88" y="91" font-family="monospace" font-size="10" fill="rgba(255,255,255,0.7)">  if (n === 0) return;</text>
+            <text x="88" y="107" font-family="monospace" font-size="10" fill="#27ae60">  // Recursive call</text>
+            <text x="88" y="123" font-family="monospace" font-size="10" fill="rgba(255,255,255,0.7)">  return solve(n-1);</text>
+            <text x="78" y="139" font-family="monospace" font-size="10" fill="#F6B93B">}</text>
+            <rect x="78" y="145" width="4" height="10" rx="1" fill="#F6B93B"/>
+            <!-- Stand -->
+            <rect x="135" y="170" width="30" height="20" rx="2" fill="rgba(255,255,255,0.1)"/>
+            <rect x="110" y="188" width="80" height="6" rx="3" fill="rgba(255,255,255,0.15)"/>
+            <!-- Floating elements -->
+            <circle cx="50" cy="60" r="15" fill="url(#cseG)" stroke="rgba(246,185,59,0.3)" stroke-width="1"/>
+            <text x="50" y="65" text-anchor="middle" font-size="12" fill="#F6B93B">AI</text>
+            <circle cx="255" cy="80" r="15" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+            <text x="255" y="85" text-anchor="middle" font-size="10" fill="rgba(255,255,255,0.7)">&lt;/&gt;</text>
+            <circle cx="40" cy="180" r="15" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+            <text x="40" y="185" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.6)">DB</text>
+            <circle cx="265" cy="200" r="15" fill="url(#cseG)" stroke="rgba(246,185,59,0.3)" stroke-width="1"/>
+            <text x="265" y="205" text-anchor="middle" font-size="9" fill="#F6B93B">ML</text>
+          </svg>
+        </div>
+      </div>
+      <div class="dept-cards-row">
+        <div class="dept-info-card">
+          <h4>Key Subjects</h4>
+          <ul>
+            <li>Data Structures & Algorithms</li>
+            <li>Machine Learning</li>
+            <li>Cloud Computing</li>
+            <li>Software Engineering</li>
+            <li>Computer Networks</li>
+            <li>Cybersecurity</li>
+          </ul>
+        </div>
+        <div class="dept-info-card">
+          <h4>Technologies</h4>
+          <ul>
+            <li>Python, Java, C++</li>
+            <li>TensorFlow, PyTorch</li>
+            <li>AWS, Azure, GCP</li>
+            <li>React, Node.js</li>
+            <li>Docker, Kubernetes</li>
+            <li>MongoDB, PostgreSQL</li>
+          </ul>
+        </div>
+        <div class="dept-info-card">
+          <h4>Career Opportunities</h4>
+          <ul>
+            <li>Software Developer</li>
+            <li>AI/ML Engineer</li>
+            <li>Cloud Architect</li>
+            <li>Full Stack Developer</li>
+            <li>DevOps Engineer</li>
+            <li>Cybersecurity Analyst</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- IT Panel -->
+    <div class="dept-panel" id="dept-it" role="tabpanel" aria-labelledby="tab-it">
+      <div class="dept-content">
+        <div class="dept-overview">
+          <h2>Information Technology</h2>
+          <p>The IT department focuses on web technologies, database management systems, enterprise networking, and software solutions. Students learn to design, develop, and manage large-scale information systems that power modern businesses.</p>
+          <p>The department emphasizes practical skills through live projects, internships, and collaborations with industry partners from Day 1.</p>
+          <div class="dept-highlights">
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>300 seats | 2 sections</div>
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>Industry-live project curriculum</div>
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>98% placement (2024-25)</div>
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>AWS Academy partner institution</div>
+          </div>
+        </div>
+        <div class="dept-illustration" style="background:linear-gradient(135deg,#1a6b4a,#27ae60)">
+          <svg viewBox="0 0 300 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Globe / Web -->
+            <circle cx="150" cy="120" r="80" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+            <ellipse cx="150" cy="120" rx="30" ry="80" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+            <line x1="70" y1="120" x2="230" y2="120" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+            <ellipse cx="150" cy="120" rx="80" ry="30" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+            <circle cx="150" cy="120" r="15" fill="rgba(255,255,255,0.2)" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+            <!-- Connection nodes -->
+            <circle cx="80" cy="60" r="8" fill="rgba(255,255,255,0.3)"/>
+            <circle cx="220" cy="70" r="8" fill="rgba(255,255,255,0.3)"/>
+            <circle cx="75" cy="190" r="8" fill="rgba(255,255,255,0.3)"/>
+            <circle cx="225" cy="185" r="8" fill="rgba(255,255,255,0.3)"/>
+            <line x1="80" y1="60" x2="150" y2="120" stroke="rgba(255,255,255,0.15)" stroke-width="1" stroke-dasharray="4"/>
+            <line x1="220" y1="70" x2="150" y2="120" stroke="rgba(255,255,255,0.15)" stroke-width="1" stroke-dasharray="4"/>
+            <line x1="75" y1="190" x2="150" y2="120" stroke="rgba(255,255,255,0.15)" stroke-width="1" stroke-dasharray="4"/>
+            <line x1="225" y1="185" x2="150" y2="120" stroke="rgba(255,255,255,0.15)" stroke-width="1" stroke-dasharray="4"/>
+          </svg>
+        </div>
+      </div>
+      <div class="dept-cards-row">
+        <div class="dept-info-card"><h4>Key Subjects</h4><ul><li>Web Technologies</li><li>Database Systems</li><li>Network Security</li><li>Software Testing</li><li>Mobile Computing</li><li>Enterprise Architecture</li></ul></div>
+        <div class="dept-info-card"><h4>Technologies</h4><ul><li>HTML5, CSS3, JavaScript</li><li>PHP, Python, Java</li><li>MySQL, Oracle, MongoDB</li><li>Angular, Vue.js</li><li>Linux, Windows Server</li><li>Cisco Networking</li></ul></div>
+        <div class="dept-info-card"><h4>Career Opportunities</h4><ul><li>Web Developer</li><li>Database Administrator</li><li>Network Engineer</li><li>IT Consultant</li><li>System Analyst</li><li>Tech Lead</li></ul></div>
+      </div>
+    </div>
+
+    <!-- AI & DS Panel -->
+    <div class="dept-panel" id="dept-aids" role="tabpanel" aria-labelledby="tab-aids">
+      <div class="dept-content">
+        <div class="dept-overview">
+          <h2>Artificial Intelligence & Data Science</h2>
+          <p>The newest and most sought-after department at PVCE, offering a specialized program in AI, machine learning, deep learning, NLP, computer vision, and big data analytics. Designed in consultation with leading AI companies.</p>
+          <p>Students work with industry-grade GPU clusters, real datasets, and build production-ready AI systems under faculty guidance with active research experience.</p>
+          <div class="dept-highlights">
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>120 seats | Elite cohort</div>
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>GPU cluster labs for deep learning</div>
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>100% placement (2024-25)</div>
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>Research collaboration with IIT Madras</div>
+          </div>
+        </div>
+        <div class="dept-illustration" style="background:linear-gradient(135deg,#6c3483,#8e44ad)">
+          <svg viewBox="0 0 300 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Neural network visualization -->
+            <!-- Input layer -->
+            <circle cx="60" cy="70" r="12" fill="rgba(255,255,255,0.2)" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+            <circle cx="60" cy="110" r="12" fill="rgba(255,255,255,0.2)" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+            <circle cx="60" cy="150" r="12" fill="rgba(255,255,255,0.2)" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+            <circle cx="60" cy="190" r="12" fill="rgba(255,255,255,0.2)" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+            <!-- Hidden layer 1 -->
+            <circle cx="130" cy="90" r="12" fill="rgba(246,185,59,0.3)" stroke="rgba(246,185,59,0.5)" stroke-width="1.5"/>
+            <circle cx="130" cy="130" r="12" fill="rgba(246,185,59,0.3)" stroke="rgba(246,185,59,0.5)" stroke-width="1.5"/>
+            <circle cx="130" cy="170" r="12" fill="rgba(246,185,59,0.3)" stroke="rgba(246,185,59,0.5)" stroke-width="1.5"/>
+            <!-- Hidden layer 2 -->
+            <circle cx="200" cy="100" r="12" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+            <circle cx="200" cy="140" r="12" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+            <circle cx="200" cy="180" r="12" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+            <!-- Output -->
+            <circle cx="265" cy="130" r="14" fill="rgba(246,185,59,0.5)" stroke="rgba(246,185,59,0.8)" stroke-width="2"/>
+            <!-- Connections (simplified) -->
+            <line x1="72" y1="70" x2="118" y2="90" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+            <line x1="72" y1="70" x2="118" y2="130" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+            <line x1="72" y1="110" x2="118" y2="90" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+            <line x1="72" y1="110" x2="118" y2="130" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+            <line x1="72" y1="110" x2="118" y2="170" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+            <line x1="72" y1="150" x2="118" y2="130" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+            <line x1="72" y1="150" x2="118" y2="170" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+            <line x1="72" y1="190" x2="118" y2="170" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+            <line x1="142" y1="90" x2="188" y2="100" stroke="rgba(246,185,59,0.2)" stroke-width="1"/>
+            <line x1="142" y1="90" x2="188" y2="140" stroke="rgba(246,185,59,0.15)" stroke-width="1"/>
+            <line x1="142" y1="130" x2="188" y2="100" stroke="rgba(246,185,59,0.15)" stroke-width="1"/>
+            <line x1="142" y1="130" x2="188" y2="140" stroke="rgba(246,185,59,0.2)" stroke-width="1"/>
+            <line x1="142" y1="130" x2="188" y2="180" stroke="rgba(246,185,59,0.15)" stroke-width="1"/>
+            <line x1="142" y1="170" x2="188" y2="140" stroke="rgba(246,185,59,0.15)" stroke-width="1"/>
+            <line x1="142" y1="170" x2="188" y2="180" stroke="rgba(246,185,59,0.2)" stroke-width="1"/>
+            <line x1="212" y1="100" x2="251" y2="130" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/>
+            <line x1="212" y1="140" x2="251" y2="130" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+            <line x1="212" y1="180" x2="251" y2="130" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/>
+          </svg>
+        </div>
+      </div>
+      <div class="dept-cards-row">
+        <div class="dept-info-card"><h4>Key Subjects</h4><ul><li>Machine Learning</li><li>Deep Learning</li><li>Natural Language Processing</li><li>Computer Vision</li><li>Big Data Analytics</li><li>Reinforcement Learning</li></ul></div>
+        <div class="dept-info-card"><h4>Technologies</h4><ul><li>Python, R, Julia</li><li>TensorFlow, Keras, PyTorch</li><li>Spark, Hadoop</li><li>Tableau, Power BI</li><li>OpenCV, spaCy</li><li>Scikit-learn, Pandas</li></ul></div>
+        <div class="dept-info-card"><h4>Career Opportunities</h4><ul><li>ML/AI Engineer</li><li>Data Scientist</li><li>NLP Researcher</li><li>Computer Vision Engineer</li><li>Data Analyst</li><li>AI Product Manager</li></ul></div>
+      </div>
+    </div>
+
+    <!-- ECE Panel -->
+    <div class="dept-panel" id="dept-ece" role="tabpanel" aria-labelledby="tab-ece">
+      <div class="dept-content">
+        <div class="dept-overview">
+          <h2>Electronics & Communication Engineering</h2>
+          <p>The ECE department offers a rigorous program covering analog & digital electronics, VLSI design, signal processing, wireless communications, embedded systems, and IoT. Students develop both theoretical foundations and practical skills.</p>
+          <div class="dept-highlights">
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>300 seats | 2 sections</div>
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>Cadence & Synopsys EDA tools</div>
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>95% placement rate</div>
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>ISRO & DRDO collaboration projects</div>
+          </div>
+        </div>
+        <div class="dept-illustration" style="background:linear-gradient(135deg,#1a3c6e,#2980b9)">
+          <svg viewBox="0 0 300 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Circuit board pattern -->
+            <rect x="50" y="50" width="200" height="160" rx="8" fill="rgba(0,0,0,0.2)" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+            <!-- Circuit traces -->
+            <path d="M70 80 H120 V110 H180 V80 H230" stroke="rgba(246,185,59,0.4)" stroke-width="2" fill="none"/>
+            <path d="M70 140 H100 V170 H200 V140 H230" stroke="rgba(255,255,255,0.2)" stroke-width="1.5" fill="none"/>
+            <path d="M150 80 V50" stroke="rgba(246,185,59,0.3)" stroke-width="1.5"/>
+            <path d="M100 110 V170" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/>
+            <path d="M200 110 V170" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/>
+            <!-- IC chip -->
+            <rect x="120" y="100" width="60" height="60" rx="4" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+            <text x="150" y="132" text-anchor="middle" font-family="monospace" font-size="10" fill="rgba(246,185,59,0.8)">IC</text>
+            <text x="150" y="148" text-anchor="middle" font-family="monospace" font-size="8" fill="rgba(255,255,255,0.5)">VLSI</text>
+            <!-- Component dots -->
+            <circle cx="90" cy="95" r="6" fill="rgba(246,185,59,0.5)"/>
+            <circle cx="210" cy="95" r="6" fill="rgba(255,255,255,0.3)"/>
+            <circle cx="90" cy="165" r="6" fill="rgba(255,255,255,0.3)"/>
+            <circle cx="210" cy="165" r="6" fill="rgba(246,185,59,0.4)"/>
+          </svg>
+        </div>
+      </div>
+      <div class="dept-cards-row">
+        <div class="dept-info-card"><h4>Key Subjects</h4><ul><li>VLSI Design</li><li>Embedded Systems</li><li>Digital Signal Processing</li><li>Wireless Communications</li><li>IoT Systems</li><li>RF & Microwave Engg.</li></ul></div>
+        <div class="dept-info-card"><h4>Technologies</h4><ul><li>Verilog, VHDL</li><li>MATLAB, LabVIEW</li><li>Arduino, Raspberry Pi</li><li>Cadence, Synopsys</li><li>5G, LTE protocols</li><li>FPGA Programming</li></ul></div>
+        <div class="dept-info-card"><h4>Career Opportunities</h4><ul><li>VLSI Design Engineer</li><li>Embedded Developer</li><li>RF Engineer</li><li>IoT Architect</li><li>Signal Processing Engineer</li><li>Communication Engineer</li></ul></div>
+      </div>
+    </div>
+
+    <!-- EEE Panel -->
+    <div class="dept-panel" id="dept-eee" role="tabpanel" aria-labelledby="tab-eee">
+      <div class="dept-content">
+        <div class="dept-overview">
+          <h2>Electrical & Electronics Engineering</h2>
+          <p>The EEE department trains students in power systems, control engineering, renewable energy technologies, smart grids, and electric vehicles. The department is at the forefront of India's energy transition.</p>
+          <div class="dept-highlights">
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>150 seats | 1 section</div>
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>Power systems simulation lab</div>
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>93% placement rate</div>
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>EV & renewable energy research focus</div>
+          </div>
+        </div>
+        <div class="dept-illustration" style="background:linear-gradient(135deg,#7b3f00,#e67e22)">
+          <svg viewBox="0 0 300 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="150,40 110,120 140,120 100,220 190,100 155,100" fill="rgba(255,255,255,0.3)" stroke="rgba(255,255,255,0.5)" stroke-width="2"/>
+            <circle cx="150" cy="130" r="60" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1" stroke-dasharray="6 4"/>
+            <circle cx="150" cy="130" r="80" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1" stroke-dasharray="4 8"/>
+          </svg>
+        </div>
+      </div>
+      <div class="dept-cards-row">
+        <div class="dept-info-card"><h4>Key Subjects</h4><ul><li>Power Systems Analysis</li><li>Electric Drives & Control</li><li>Renewable Energy</li><li>Smart Grid Technology</li><li>Electric Vehicle Engg.</li><li>Power Electronics</li></ul></div>
+        <div class="dept-info-card"><h4>Technologies</h4><ul><li>MATLAB/Simulink</li><li>PSCAD, ETAP</li><li>PLC & SCADA</li><li>Solar & Wind Systems</li><li>Battery Management</li><li>Motor Drive Controllers</li></ul></div>
+        <div class="dept-info-card"><h4>Career Opportunities</h4><ul><li>Electrical Engineer</li><li>Power System Analyst</li><li>EV Engineer</li><li>Energy Consultant</li><li>Control Systems Engineer</li><li>Renewable Energy Specialist</li></ul></div>
+      </div>
+    </div>
+
+    <!-- MECH Panel -->
+    <div class="dept-panel" id="dept-mech" role="tabpanel" aria-labelledby="tab-mech">
+      <div class="dept-content">
+        <div class="dept-overview">
+          <h2>Mechanical Engineering</h2>
+          <p>The Mechanical Engineering department covers thermodynamics, fluid mechanics, manufacturing processes, robotics, CAD/CAM, and advanced materials. A well-rounded program for engineers shaping the physical world.</p>
+          <div class="dept-highlights">
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>150 seats | 1 section</div>
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>CNC & 3D printing lab</div>
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>90% placement rate</div>
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>Automotive & aerospace industry tie-ups</div>
+          </div>
+        </div>
+        <div class="dept-illustration" style="background:linear-gradient(135deg,#1c2833,#34495e)">
+          <svg viewBox="0 0 300 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Gear -->
+            <circle cx="150" cy="130" r="60" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+            <circle cx="150" cy="130" r="35" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+            <circle cx="150" cy="130" r="12" fill="rgba(246,185,59,0.5)" stroke="rgba(246,185,59,0.8)" stroke-width="2"/>
+            <!-- Gear teeth -->
+            <rect x="145" y="62" width="10" height="15" rx="2" fill="rgba(255,255,255,0.2)"/>
+            <rect x="145" y="183" width="10" height="15" rx="2" fill="rgba(255,255,255,0.2)"/>
+            <rect x="82" y="125" width="15" height="10" rx="2" fill="rgba(255,255,255,0.2)"/>
+            <rect x="203" y="125" width="15" height="10" rx="2" fill="rgba(255,255,255,0.2)"/>
+            <rect x="96" y="79" width="11" height="15" rx="2" fill="rgba(255,255,255,0.15)" transform="rotate(-45 96 79)"/>
+            <rect x="183" y="168" width="11" height="15" rx="2" fill="rgba(255,255,255,0.15)" transform="rotate(-45 183 168)"/>
+          </svg>
+        </div>
+      </div>
+      <div class="dept-cards-row">
+        <div class="dept-info-card"><h4>Key Subjects</h4><ul><li>Thermodynamics</li><li>Fluid Mechanics</li><li>Manufacturing Technology</li><li>CAD/CAM</li><li>Robotics & Automation</li><li>Finite Element Analysis</li></ul></div>
+        <div class="dept-info-card"><h4>Technologies</h4><ul><li>AutoCAD, SolidWorks</li><li>ANSYS, CATIA</li><li>CNC Machining</li><li>3D Printing / AM</li><li>MATLAB for Simulation</li><li>Robot Operating System</li></ul></div>
+        <div class="dept-info-card"><h4>Career Opportunities</h4><ul><li>Design Engineer</li><li>Production Engineer</li><li>R&D Engineer</li><li>Automotive Engineer</li><li>Robotics Specialist</li><li>Quality Engineer</li></ul></div>
+      </div>
+    </div>
+
+    <!-- CIVIL Panel -->
+    <div class="dept-panel" id="dept-civil" role="tabpanel" aria-labelledby="tab-civil">
+      <div class="dept-content">
+        <div class="dept-overview">
+          <h2>Civil Engineering</h2>
+          <p>The Civil Engineering department trains students in structural analysis, transportation planning, environmental engineering, geotechnical engineering, and smart infrastructure design. Build the future infrastructure of India and the world.</p>
+          <div class="dept-highlights">
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>150 seats | 1 section</div>
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>Hydraulics & structural labs</div>
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>88% placement rate</div>
+            <div class="dept-highlight"><span class="dept-highlight-dot"></span>TNRDC & government tie-ups</div>
+          </div>
+        </div>
+        <div class="dept-illustration" style="background:linear-gradient(135deg,#0b3d2e,#16a085)">
+          <svg viewBox="0 0 300 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Building skyline -->
+            <rect x="40" y="140" width="40" height="100" rx="3" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+            <rect x="90" y="100" width="50" height="140" rx="3" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+            <rect x="150" y="60" width="60" height="180" rx="3" fill="rgba(255,255,255,0.2)" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+            <rect x="220" y="120" width="45" height="120" rx="3" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+            <!-- Windows -->
+            <rect x="50" y="155" width="8" height="10" rx="1" fill="rgba(246,185,59,0.4)"/>
+            <rect x="62" y="155" width="8" height="10" rx="1" fill="rgba(255,255,255,0.2)"/>
+            <rect x="100" y="115" width="8" height="10" rx="1" fill="rgba(246,185,59,0.3)"/>
+            <rect x="115" y="115" width="8" height="10" rx="1" fill="rgba(255,255,255,0.2)"/>
+            <rect x="100" y="135" width="8" height="10" rx="1" fill="rgba(255,255,255,0.15)"/>
+            <rect x="115" y="135" width="8" height="10" rx="1" fill="rgba(246,185,59,0.3)"/>
+            <rect x="160" y="75" width="8" height="10" rx="1" fill="rgba(255,255,255,0.2)"/>
+            <rect x="175" y="75" width="8" height="10" rx="1" fill="rgba(246,185,59,0.4)"/>
+            <rect x="190" y="75" width="8" height="10" rx="1" fill="rgba(255,255,255,0.2)"/>
+            <!-- Ground line -->
+            <line x1="30" y1="240" x2="270" y2="240" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+            <rect x="20" y="240" width="260" height="6" rx="3" fill="rgba(255,255,255,0.08)"/>
+          </svg>
+        </div>
+      </div>
+      <div class="dept-cards-row">
+        <div class="dept-info-card"><h4>Key Subjects</h4><ul><li>Structural Analysis</li><li>Transportation Engineering</li><li>Environmental Engineering</li><li>Geotechnical Engineering</li><li>Remote Sensing & GIS</li><li>Water Resources</li></ul></div>
+        <div class="dept-info-card"><h4>Technologies</h4><ul><li>AutoCAD Civil 3D</li><li>STAAD Pro, SAP2000</li><li>ArcGIS, QGIS</li><li>ETABS for Buildings</li><li>HEC-RAS for Hydraulics</li><li>BIM (Revit)</li></ul></div>
+        <div class="dept-info-card"><h4>Career Opportunities</h4><ul><li>Structural Engineer</li><li>Site Engineer</li><li>Urban Planner</li><li>Environmental Engineer</li><li>GIS Analyst</li><li>Project Manager</li></ul></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+<script src="assets/js/components.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
